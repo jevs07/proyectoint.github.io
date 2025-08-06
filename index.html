@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Producción</title>
+</head>
+<body background="degrado.jpg">
+    
+    <center>
+        <br>
+        <img src="form.gif" alt="Animación" width="1000" height="300">
+        <br><br>
+        
+        <h2><font color="#003366" face="Arial">FORMULARIO</font></h2>
+        <br>
+        
+        <form action="#" method="post">
+            <table bgcolor="#ffffff" cellpadding="15" cellspacing="2" border="3" bordercolor="#0066cc">
+                
+                <tr bgcolor="#0066cc">
+                    <td colspan="2" align="center">
+                        <h3><font color="white" face="Arial">DATOS</font></h3>
+                    </td>
+                </tr>
+                
+                <tr bgcolor="#cce6ff">
+                    <td width="200"><b><font color="#003366">Fecha de Producción:</font></b></td>
+                    <td><input type="date" id="fecha" name="fecha" required></td>
+                </tr>
+                
+                <tr bgcolor="#ffffff">
+                    <td><b><font color="#003366">Cantidad de Ladrillos:</font></b></td>
+                    <td><input type="number" id="cantidad" name="cantidad" min="1" required></td>
+                </tr>
+                
+                <tr bgcolor="#cce6ff">
+                    <td><b><font color="#003366">Tipo de Plástico:</font></b></td>
+                    <td>
+                        <select id="plastico" name="plastico" required>
+                            <option value="">-- Seleccione --</option>
+                            <option value="PET">PET - Botellas de agua y refrescos</option>
+                            <option value="HDPE">HDPE - Envases de detergente y shampoo</option>
+                            <option value="LDPE">LDPE - Bolsas plásticas y films</option>
+                            <option value="PP">PP - Tapas de botellas y envases</option>
+                            <option value="PS">PS - Vasos desechables y espuma</option>
+                            <option value="Otro">Otro tipo de plástico</option>
+                        </select>
+                    </td>
+                </tr>
+                
+                <tr bgcolor="#ffffff">
+                    <td><b><font color="#003366">Peso Total (kg):</font></b></td>
+                    <td><input type="number" id="peso" name="peso" min="0" step="0.1" required></td>
+                </tr>
+                
+                <tr bgcolor="#cce6ff">
+                    <td><b><font color="#003366">Responsable:</font></b></td>
+                    <td><input type="text" id="responsable" name="responsable" required></td>
+                </tr>
+                
+                <tr bgcolor="#cce6ff">
+                    <td><b><font color="#003366">Color del Ladrillo:</font></b></td>
+                    <td><input type="color" id="color" name="color" value="#b8860b" required></td>
+                </tr>
+                
+                <tr bgcolor="#ffffff">
+                    <td><b><font color="#003366">Costo Aproximado:</font></b></td>
+                    <td><input type="number" id="costo" name="costo" min="0" step="0.01" required></td>
+                </tr>
+                
+                <tr bgcolor="#0066cc">
+                    <td colspan="2" align="center">
+                        <br>
+                        <input Type="submit" value="Enviar">
+                        <br><br>
+                    </td>
+                </tr>
+                
+            </table>
+        </form>
+        
+    </center>
+    
+</body>
+</html>
